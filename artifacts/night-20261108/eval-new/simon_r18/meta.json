@@ -1,0 +1,110 @@
+{
+ "t1": "sub-032633_ses-014_run-1_T1w.nii.gz",
+ "size": 512,
+ "target_px": 120.0,
+ "eye_mouth_mm": 63.818748956223395,
+ "n_vertices": 192996,
+ "n_faces": 385992,
+ "mesh_qc": {
+  "mesh_config": {
+   "name": "t1_v1",
+   "input": "t1",
+   "rel_thr": 0.15,
+   "intensity_sigma_mm": 0.7,
+   "closing_mm": 2.0,
+   "mask_sigma_mm": 1.0,
+   "remove_markers": true,
+   "closing_iterations": 2,
+   "voxel_mm": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "removed_markers": []
+ },
+ "render_views": "^grid_y[+-]0[03]0_p[+-](00|15)_",
+ "views": [
+  {
+   "name": "grid_y-030_p-15_f050",
+   "kind": "grid",
+   "yaw": -30,
+   "pitch": -15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+000_p-15_f050",
+   "kind": "grid",
+   "yaw": 0,
+   "pitch": -15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+030_p-15_f050",
+   "kind": "grid",
+   "yaw": 30,
+   "pitch": -15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y-030_p+00_f050",
+   "kind": "grid",
+   "yaw": -30,
+   "pitch": 0,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+000_p+00_f050",
+   "kind": "grid",
+   "yaw": 0,
+   "pitch": 0,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+030_p+00_f050",
+   "kind": "grid",
+   "yaw": 30,
+   "pitch": 0,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y-030_p+15_f050",
+   "kind": "grid",
+   "yaw": -30,
+   "pitch": 15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+000_p+15_f050",
+   "kind": "grid",
+   "yaw": 0,
+   "pitch": 15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  },
+  {
+   "name": "grid_y+030_p+15_f050",
+   "kind": "grid",
+   "yaw": 30,
+   "pitch": 15,
+   "f_equiv_mm": 50.0,
+   "f_px": 711.1111111111111,
+   "dist_mm": 378.1851789998424
+  }
+ ]
+}

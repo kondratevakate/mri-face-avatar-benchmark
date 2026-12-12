@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# Never commit data: MRI-derived renders, meshes, landmarks and model assets live outside the repository (DATA_ROOT)
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.pkl
+*.tar
+*.pt
+*.pth
+*.safetensors
+*.zip
+bundle/
+pred_*/
+# MRI-derived figures (faces, error maps) live outside the repository, never in git
+results/
+*.png
+
+# Local build outputs
+output/

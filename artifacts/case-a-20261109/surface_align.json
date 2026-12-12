@@ -1,0 +1,106 @@
+{
+ "reference": "kate_2022",
+ "scalp_y_mm": 45.0,
+ "max_gap_mm": 8.0,
+ "sessions": [
+  {
+   "label": "kate_2018",
+   "epoch": "2018",
+   "model": "GE 3D FSPGR BRAVO 1 mm",
+   "mesh_config": "t1_v1",
+   "status": "ok",
+   "icp_trimmed_residual_mm": 0.9645785190103454,
+   "best_start_deg": [
+    10,
+    0
+   ],
+   "rotation_deg": 4.600194475516891,
+   "scalp_abs_median_mm": 0.859639922100949,
+   "scalp_median_signed_mm": -0.25491422736252367,
+   "regions_median_mm": {
+    "forehead": 0.4838296932209314,
+    "temples": -1.3567512519263565,
+    "periorbital": 0.7779850000128947,
+    "nose": -0.2549622945643506,
+    "cheeks": null,
+    "lips": null,
+    "chin": null
+   },
+   "regions_covered_frac": {
+    "forehead": 1.0,
+    "temples": 1.0,
+    "periorbital": 1.0,
+    "nose": 0.8248587570621468,
+    "cheeks": 0.28106320742719065,
+    "lips": 0.0,
+    "chin": 0.0
+   }
+  },
+  {
+   "label": "kate_2022",
+   "epoch": "2022",
+   "model": "Siemens T1 SE sag 6 mm",
+   "mesh_config": "t1_thick_iso1_v1",
+   "status": "ok",
+   "icp_trimmed_residual_mm": 1.7919543633743558e-06,
+   "best_start_deg": [
+    0,
+    0
+   ],
+   "rotation_deg": 0.0,
+   "scalp_abs_median_mm": 1.3565754505409946e-06,
+   "scalp_median_signed_mm": -1.556374944777072e-09,
+   "regions_median_mm": {
+    "forehead": 7.142205335665999e-09,
+    "temples": 1.842452142889981e-08,
+    "periorbital": 7.811408248519105e-08,
+    "nose": 5.2382986454354073e-08,
+    "cheeks": -1.9123128123723872e-08,
+    "lips": 6.769304693089666e-08,
+    "chin": 2.3620472685522476e-08
+   },
+   "regions_covered_frac": {
+    "forehead": 1.0,
+    "temples": 1.0,
+    "periorbital": 1.0,
+    "nose": 1.0,
+    "cheeks": 1.0,
+    "lips": 1.0,
+    "chin": 1.0
+   }
+  },
+  {
+   "label": "kate_2024",
+   "epoch": "2024",
+   "model": "Philips T1 FFE sag 6 mm",
+   "mesh_config": "t1_thick_iso1_v1",
+   "status": "ok",
+   "icp_trimmed_residual_mm": 0.8260705470116522,
+   "best_start_deg": [
+    -10,
+    0
+   ],
+   "rotation_deg": 8.471252881859487,
+   "scalp_abs_median_mm": 0.7462153078583424,
+   "scalp_median_signed_mm": -0.444440760078092,
+   "regions_median_mm": {
+    "forehead": -0.4261050818723989,
+    "temples": -0.9434008934562433,
+    "periorbital": 2.630102441666902,
+    "nose": 2.430523471474503,
+    "cheeks": 0.9239389773361493,
+    "lips": null,
+    "chin": null
+   },
+   "regions_covered_frac": {
+    "forehead": 1.0,
+    "temples": 1.0,
+    "periorbital": 1.0,
+    "nose": 1.0,
+    "cheeks": 1.0,
+    "lips": 0.3832896215811165,
+    "chin": 0.0
+   }
+  }
+ ]
+}

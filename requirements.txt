@@ -1,0 +1,38 @@
+# Analysis and test environment (Python 3.12; tests also pass on 3.11).
+# GPU method runners (gpu/) each need their own environment: see README, "Methods".
+bibtexparser==2.1.0
+certifi==2026.10.23
+charset-normalizer==3.5.2
+idna==3.20
+ImageIO==2.38.1
+lazy-loader==0.6
+llvmlite==0.50.0
+networkx==3.7
+nibabel==5.4.2
+numba==0.68.1
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+packaging==26.3
+pillow==13.0.0
+pylatexenc==2.11
+requests==2.34.2
+scikit-image==0.26.0
+scipy==1.18.1
+simpleitk==2.5.7
+tifffile==2026.10.15
+typing_extensions==4.16.0
+urllib3==2.8.0
+
+# Used by the analysis, figures and the gradnl/ComBat steps but absent from environment.txt;
+# versions are those of the second workstation the tests were also run on (Python 3.11).
+matplotlib==3.10.8
+pandas==2.3.3
+neuroCombat==0.2.12
+deepbet==1.0.2
+PyYAML==6.0.3
+
+# Tests
+iniconfig==2.3.1
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0

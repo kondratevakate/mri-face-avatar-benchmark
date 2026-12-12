@@ -1,0 +1,526 @@
+{
+ "problems": [],
+ "status_counts": {
+  "ixi_102/eval.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "ixi_102/eval_ext-deca.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "ixi_102/eval_ext-flexavatar.json": {
+   "error": 3,
+   "not_run": 47
+  },
+  "ixi_102/eval_ext-gagavatar.json": {
+   "ok": 47,
+   "no_face": 3
+  },
+  "ixi_102/eval_ext-gagavatar_mean.json": {
+   "ok": 47,
+   "no_face": 3
+  },
+  "ixi_102/eval_ext-lam.json": {
+   "error": 12,
+   "ok": 38
+  },
+  "ixi_102/eval_ext-lam_mean.json": {
+   "error": 12,
+   "ok": 38
+  },
+  "ixi_102/eval_ext-lam_op05.json": {
+   "error": 12,
+   "ok": 38
+  },
+  "ixi_102/eval_ext-mica.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "ixi_102/eval_ext-smirk.json": {
+   "no_face": 19,
+   "ok": 31
+  },
+  "ixi_102/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "ixi_102/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "ixi_102/eval_ext-uika_op05.json": {
+   "ok": 50
+  },
+  "ixi_102/eval_mb05.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "ixi_102/eval_mediapipe.json": {
+   "no_face": 19,
+   "ok": 31
+  },
+  "mida_v1/eval.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_ext-deca.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_ext-deca_noeye.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_ext-flexavatar.json": {
+   "error": 35,
+   "ok": 15
+  },
+  "mida_v1/eval_ext-flexavatar_mean.json": {
+   "error": 35,
+   "ok": 15
+  },
+  "mida_v1/eval_ext-flexavatar_op05.json": {
+   "error": 35,
+   "ok": 15
+  },
+  "mida_v1/eval_ext-gagavatar.json": {
+   "no_face": 5,
+   "ok": 45
+  },
+  "mida_v1/eval_ext-gagavatar_mean.json": {
+   "no_face": 5,
+   "ok": 45
+  },
+  "mida_v1/eval_ext-gagavatar_noeye.json": {
+   "no_face": 5,
+   "ok": 45
+  },
+  "mida_v1/eval_ext-lam.json": {
+   "error": 21,
+   "ok": 29
+  },
+  "mida_v1/eval_ext-lam_mean.json": {
+   "error": 21,
+   "ok": 29
+  },
+  "mida_v1/eval_ext-lam_op05.json": {
+   "error": 21,
+   "ok": 29
+  },
+  "mida_v1/eval_ext-mica.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_ext-mica_noeye.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_ext-smirk.json": {
+   "no_face": 15,
+   "ok": 35
+  },
+  "mida_v1/eval_ext-smirk_noeye.json": {
+   "no_face": 15,
+   "ok": 35
+  },
+  "mida_v1/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "mida_v1/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "mida_v1/eval_mb05.json": {
+   "ok": 41,
+   "no_face": 9
+  },
+  "mida_v1/eval_mediapipe.json": {
+   "no_face": 15,
+   "ok": 35
+  },
+  "myc_ses-003/eval.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_ext-deca.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_ext-deca_noeye.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_ext-flexavatar.json": {
+   "error": 31,
+   "ok": 19
+  },
+  "myc_ses-003/eval_ext-flexavatar_mean.json": {
+   "error": 31,
+   "ok": 19
+  },
+  "myc_ses-003/eval_ext-flexavatar_op05.json": {
+   "error": 31,
+   "ok": 19,
+   "ok_sparse_in_mask": 1
+  },
+  "myc_ses-003/eval_ext-gagavatar.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "myc_ses-003/eval_ext-gagavatar_mean.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "myc_ses-003/eval_ext-gagavatar_noeye.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "myc_ses-003/eval_ext-lam.json": {
+   "error": 10,
+   "ok": 40
+  },
+  "myc_ses-003/eval_ext-lam_mean.json": {
+   "error": 10,
+   "ok": 40
+  },
+  "myc_ses-003/eval_ext-lam_op05.json": {
+   "error": 10,
+   "ok": 40,
+   "ok_sparse_in_mask": 1
+  },
+  "myc_ses-003/eval_ext-mica.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_ext-mica_noeye.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_ext-smirk.json": {
+   "no_face": 16,
+   "ok": 34
+  },
+  "myc_ses-003/eval_ext-smirk_noeye.json": {
+   "no_face": 16,
+   "ok": 34
+  },
+  "myc_ses-003/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "myc_ses-003/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-003/eval_mb05.json": {
+   "ok": 42,
+   "no_face": 8
+  },
+  "myc_ses-003/eval_mediapipe.json": {
+   "no_face": 16,
+   "ok": 34
+  },
+  "myc_ses-006/eval.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_ext-deca.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_ext-deca_noeye.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_ext-flexavatar.json": {
+   "error": 33,
+   "ok": 17
+  },
+  "myc_ses-006/eval_ext-flexavatar_mean.json": {
+   "error": 33,
+   "ok": 17
+  },
+  "myc_ses-006/eval_ext-flexavatar_op05.json": {
+   "error": 33,
+   "ok": 17
+  },
+  "myc_ses-006/eval_ext-gagavatar.json": {
+   "no_face": 3,
+   "ok": 47
+  },
+  "myc_ses-006/eval_ext-gagavatar_mean.json": {
+   "no_face": 3,
+   "ok": 47
+  },
+  "myc_ses-006/eval_ext-gagavatar_noeye.json": {
+   "no_face": 3,
+   "ok": 47
+  },
+  "myc_ses-006/eval_ext-lam.json": {
+   "ok": 42,
+   "error": 8
+  },
+  "myc_ses-006/eval_ext-lam_mean.json": {
+   "ok": 42,
+   "error": 8
+  },
+  "myc_ses-006/eval_ext-lam_op05.json": {
+   "ok": 42,
+   "error": 8
+  },
+  "myc_ses-006/eval_ext-mica.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_ext-mica_noeye.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_ext-smirk.json": {
+   "no_face": 12,
+   "ok": 38
+  },
+  "myc_ses-006/eval_ext-smirk_noeye.json": {
+   "no_face": 12,
+   "ok": 38
+  },
+  "myc_ses-006/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "myc_ses-006/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-006/eval_mb05.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-006/eval_mediapipe.json": {
+   "no_face": 12,
+   "ok": 38
+  },
+  "myc_ses-008/eval.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_ext-deca.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_ext-deca_noeye.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_ext-flexavatar.json": {
+   "error": 30,
+   "ok": 20
+  },
+  "myc_ses-008/eval_ext-flexavatar_mean.json": {
+   "error": 30,
+   "ok": 20
+  },
+  "myc_ses-008/eval_ext-flexavatar_op05.json": {
+   "error": 30,
+   "ok": 20
+  },
+  "myc_ses-008/eval_ext-gagavatar.json": {
+   "ok": 50
+  },
+  "myc_ses-008/eval_ext-gagavatar_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-008/eval_ext-gagavatar_noeye.json": {
+   "ok": 50
+  },
+  "myc_ses-008/eval_ext-lam.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-008/eval_ext-lam_mean.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-008/eval_ext-lam_op05.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-008/eval_ext-mica.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_ext-mica_noeye.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_ext-smirk.json": {
+   "no_face": 13,
+   "ok": 37
+  },
+  "myc_ses-008/eval_ext-smirk_noeye.json": {
+   "no_face": 13,
+   "ok": 37
+  },
+  "myc_ses-008/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "myc_ses-008/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-008/eval_mb05.json": {
+   "ok": 45,
+   "no_face": 5
+  },
+  "myc_ses-008/eval_mediapipe.json": {
+   "no_face": 13,
+   "ok": 37
+  },
+  "myc_ses-010/eval.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_ext-deca.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_ext-deca_noeye.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_ext-flexavatar.json": {
+   "error": 40,
+   "ok": 10
+  },
+  "myc_ses-010/eval_ext-flexavatar_mean.json": {
+   "error": 40,
+   "ok": 10
+  },
+  "myc_ses-010/eval_ext-flexavatar_op05.json": {
+   "error": 40,
+   "ok": 10
+  },
+  "myc_ses-010/eval_ext-gagavatar.json": {
+   "ok": 50
+  },
+  "myc_ses-010/eval_ext-gagavatar_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-010/eval_ext-gagavatar_noeye.json": {
+   "ok": 50
+  },
+  "myc_ses-010/eval_ext-lam.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-010/eval_ext-lam_mean.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-010/eval_ext-lam_op05.json": {
+   "error": 11,
+   "ok": 39
+  },
+  "myc_ses-010/eval_ext-mica.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_ext-mica_noeye.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_ext-smirk.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "myc_ses-010/eval_ext-smirk_noeye.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "myc_ses-010/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "myc_ses-010/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "myc_ses-010/eval_mb05.json": {
+   "ok": 46,
+   "no_face": 4
+  },
+  "myc_ses-010/eval_mediapipe.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_ext-deca.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_ext-deca_noeye.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_ext-flexavatar.json": {
+   "error": 44,
+   "ok": 6
+  },
+  "simon_s099/eval_ext-flexavatar_mean.json": {
+   "error": 44,
+   "ok": 6
+  },
+  "simon_s099/eval_ext-flexavatar_op05.json": {
+   "error": 44,
+   "ok": 6
+  },
+  "simon_s099/eval_ext-gagavatar.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "simon_s099/eval_ext-gagavatar_mean.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "simon_s099/eval_ext-gagavatar_noeye.json": {
+   "no_face": 4,
+   "ok": 46
+  },
+  "simon_s099/eval_ext-lam.json": {
+   "error": 20,
+   "ok": 30
+  },
+  "simon_s099/eval_ext-lam_mean.json": {
+   "error": 20,
+   "ok": 30
+  },
+  "simon_s099/eval_ext-lam_op05.json": {
+   "error": 20,
+   "ok": 30
+  },
+  "simon_s099/eval_ext-mica.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_ext-mica_noeye.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_ext-smirk.json": {
+   "no_face": 17,
+   "ok": 33
+  },
+  "simon_s099/eval_ext-smirk_noeye.json": {
+   "no_face": 17,
+   "ok": 33
+  },
+  "simon_s099/eval_ext-uika.json": {
+   "ok": 50
+  },
+  "simon_s099/eval_ext-uika_mean.json": {
+   "ok": 50
+  },
+  "simon_s099/eval_mb05.json": {
+   "no_face": 11,
+   "ok": 39
+  },
+  "simon_s099/eval_mediapipe.json": {
+   "no_face": 17,
+   "ok": 33
+  }
+ }
+}

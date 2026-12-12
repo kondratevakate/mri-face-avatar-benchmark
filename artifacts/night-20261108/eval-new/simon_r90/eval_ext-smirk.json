@@ -1,0 +1,803 @@
+[
+ {
+  "view": "grid_y-030_p-15_f050",
+  "kind": "grid",
+  "yaw": -30,
+  "pitch": -15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 3.2332311954027726,
+   "p90_abs": 13.821074251841141,
+   "median_signed": -1.6454343303827694,
+   "median_abs_seen": 2.376234722447055,
+   "median_abs_unseen": 5.710015197978315,
+   "frac_seen": 0.6291061118853275,
+   "depth_offset_mm": 23.0,
+   "face": {
+    "n_pred_in_mask": 2256,
+    "median_abs": 2.0906667230252705,
+    "p90_abs": 11.801730713362115,
+    "median_signed": -0.7860715182980147,
+    "median_abs_seen": 2.0555662549071596,
+    "median_abs_unseen": 2.409144273808557,
+    "frac_seen": 0.8874113475177305,
+    "regions_median_abs": {
+     "forehead": 2.8126853329546195,
+     "temples": 2.7338151143078298,
+     "periorbital": 2.298712891993766,
+     "nose": 1.327241794282632,
+     "cheeks": 1.654439627723934,
+     "lips": 2.0212516557825806,
+     "chin": 3.000621663842484
+    },
+    "regions_median_signed": {
+     "forehead": -2.292320282620279,
+     "temples": -1.6700508304945085,
+     "periorbital": -0.8284427332492788,
+     "nose": -0.34305273355287474,
+     "cheeks": -0.659114675580232,
+     "lips": -0.15257457670226163,
+     "chin": 2.2353840782104104
+    },
+    "completeness_median_mm": 3.3027385116676724,
+    "completeness_frac_within": 0.2130448138161712,
+    "completeness_frac_within_seen": 0.24424676933970615
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.636663262573475,
+   "p90_abs": 11.635944702428265,
+   "median_signed": 0.04571154176627228,
+   "median_abs_seen": 2.5278857302621245,
+   "median_abs_unseen": 2.8237222733876552,
+   "frac_seen": 0.5920764483376468,
+   "icp_scale": 1.0812885675252006,
+   "icp_scale_bounded": false,
+   "size_error": -0.07517749652273664,
+   "depth_scale": 0.9906117934474242,
+   "face": {
+    "n_pred_in_mask": 2274,
+    "median_abs": 2.39704828984915,
+    "p90_abs": 11.886576820461642,
+    "median_signed": 0.6367590351880432,
+    "median_abs_seen": 2.4873635808165284,
+    "median_abs_unseen": 1.6691941092258173,
+    "frac_seen": 0.8940193491644679,
+    "regions_median_abs": {
+     "forehead": 3.2873105497632196,
+     "temples": 2.528609793632362,
+     "periorbital": 2.2671422038388074,
+     "nose": 1.4978153659593245,
+     "cheeks": 1.068267982972217,
+     "lips": 2.137891819652542,
+     "chin": 3.6580678657224777
+    },
+    "regions_median_signed": {
+     "forehead": 0.4419764726345537,
+     "temples": -0.3932202941251162,
+     "periorbital": 0.4280875300067866,
+     "nose": 1.2755829197293385,
+     "cheeks": 1.011945285768119,
+     "lips": 0.8302193651739779,
+     "chin": 2.4763683535897325
+    },
+    "completeness_median_mm": 3.2929649539419636,
+    "completeness_frac_within": 0.17761698351479574,
+    "completeness_frac_within_seen": 0.1898123561692335
+   }
+  }
+ },
+ {
+  "view": "grid_y+000_p-15_f050",
+  "kind": "grid",
+  "yaw": 0,
+  "pitch": -15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 2.996630662429321,
+   "p90_abs": 12.381322856917084,
+   "median_signed": -1.0001576160154906,
+   "median_abs_seen": 2.552951107153807,
+   "median_abs_unseen": 3.8779109522783552,
+   "frac_seen": 0.5940672904638662,
+   "depth_offset_mm": 18.0,
+   "face": {
+    "n_pred_in_mask": 2241,
+    "median_abs": 2.3781714551540247,
+    "p90_abs": 11.09162816280812,
+    "median_signed": 0.04881221405618483,
+    "median_abs_seen": 2.521087057946083,
+    "median_abs_unseen": 1.0965390155474268,
+    "frac_seen": 0.9370816599732262,
+    "regions_median_abs": {
+     "forehead": 4.402356464623505,
+     "temples": 2.5272540541114985,
+     "periorbital": 2.6631464426925238,
+     "nose": 1.2136990850046447,
+     "cheeks": 1.3389724014456164,
+     "lips": 1.5547181799627547,
+     "chin": 1.0020667346744692
+    },
+    "regions_median_signed": {
+     "forehead": -1.5265963827961362,
+     "temples": -1.1806213446550575,
+     "periorbital": 0.485806250140967,
+     "nose": 0.32620381480992333,
+     "cheeks": -0.35182552694039326,
+     "lips": -1.2019796740740576,
+     "chin": 0.04881221405618483
+    },
+    "completeness_median_mm": 3.171374917881515,
+    "completeness_frac_within": 0.21208914980033447,
+    "completeness_frac_within_seen": 0.2033452633116646
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.3143104740534888,
+   "p90_abs": 11.259809597967463,
+   "median_signed": 0.19569887250038964,
+   "median_abs_seen": 2.2138472731502117,
+   "median_abs_unseen": 2.5126877124723177,
+   "frac_seen": 0.6008361536930121,
+   "icp_scale": 1.0450924852706933,
+   "icp_scale_bounded": false,
+   "size_error": -0.04314688499459807,
+   "depth_scale": 0.9860384102595549,
+   "face": {
+    "n_pred_in_mask": 2201,
+    "median_abs": 2.1694596477688166,
+    "p90_abs": 11.430068084103011,
+    "median_signed": 0.6280011193122911,
+    "median_abs_seen": 2.262585107481595,
+    "median_abs_unseen": 1.0694849801551725,
+    "frac_seen": 0.9413902771467515,
+    "regions_median_abs": {
+     "forehead": 3.4572010369733004,
+     "temples": 2.683161276772767,
+     "periorbital": 2.150271965793081,
+     "nose": 1.4566399255841926,
+     "cheeks": 1.0888199688749556,
+     "lips": 1.5177243421415632,
+     "chin": 3.136666459556127
+    },
+    "regions_median_signed": {
+     "forehead": -1.0664447034641185,
+     "temples": -0.48266649800435657,
+     "periorbital": 0.4581613603016895,
+     "nose": 1.3419616526555807,
+     "cheeks": 0.9875537366826326,
+     "lips": 0.7230256063999638,
+     "chin": 2.7699069174857947
+    },
+    "completeness_median_mm": 3.1592598900495217,
+    "completeness_frac_within": 0.1867981842383699,
+    "completeness_frac_within_seen": 0.17818274779051932
+   }
+  }
+ },
+ {
+  "view": "grid_y+030_p-15_f050",
+  "kind": "grid",
+  "yaw": 30,
+  "pitch": -15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 5.773615549002576,
+   "p90_abs": 15.826305390258623,
+   "median_signed": -3.5976293507966948,
+   "median_abs_seen": 3.8238745644438943,
+   "median_abs_unseen": 9.43552199002739,
+   "frac_seen": 0.5727652797133187,
+   "depth_offset_mm": 27.0,
+   "face": {
+    "n_pred_in_mask": 2117,
+    "median_abs": 3.5988742184301894,
+    "p90_abs": 15.336792043946478,
+    "median_signed": -3.3190824982332146,
+    "median_abs_seen": 3.2479906295630325,
+    "median_abs_unseen": 7.099083812381991,
+    "frac_seen": 0.7945205479452054,
+    "regions_median_abs": {
+     "forehead": 5.037897746721995,
+     "temples": 9.005260123696171,
+     "periorbital": 3.063567643195041,
+     "nose": 1.6700209146316451,
+     "cheeks": 4.836088074468757,
+     "lips": 4.4851778875551656,
+     "chin": 1.9123872687930572
+    },
+    "regions_median_signed": {
+     "forehead": -4.88249991450358,
+     "temples": -9.005260123696171,
+     "periorbital": -2.9342551079174477,
+     "nose": -1.552386307439622,
+     "cheeks": -4.836088074468757,
+     "lips": -4.4851778875551656,
+     "chin": -1.1885648665740065
+    },
+    "completeness_median_mm": 4.371041267004856,
+    "completeness_frac_within": 0.12584047237107068,
+    "completeness_frac_within_seen": 0.1428635107426228
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.4533375412254577,
+   "p90_abs": 11.587701678780215,
+   "median_signed": 0.1248752822415683,
+   "median_abs_seen": 2.3791762554835145,
+   "median_abs_unseen": 2.563703553169515,
+   "frac_seen": 0.571769858650209,
+   "icp_scale": 1.056417789523004,
+   "icp_scale_bounded": false,
+   "size_error": -0.053404808289415406,
+   "depth_scale": 0.9945334433739605,
+   "face": {
+    "n_pred_in_mask": 2213,
+    "median_abs": 2.183247978100591,
+    "p90_abs": 12.152842962589684,
+    "median_signed": 0.5200860236697709,
+    "median_abs_seen": 2.215831297620934,
+    "median_abs_unseen": 1.9875913165991825,
+    "frac_seen": 0.8255761409850881,
+    "regions_median_abs": {
+     "forehead": 3.134655511301628,
+     "temples": 3.322716083005398,
+     "periorbital": 2.2147352435035828,
+     "nose": 1.0432458898547095,
+     "cheeks": 1.4987512289978613,
+     "lips": 1.7513203566810316,
+     "chin": 6.57682743186707
+    },
+    "regions_median_signed": {
+     "forehead": -0.4976983554255401,
+     "temples": -1.3845342619233563,
+     "periorbital": 0.4487339354744857,
+     "nose": 0.7656514807242378,
+     "cheeks": 0.998527413278758,
+     "lips": 0.3237808722167925,
+     "chin": 5.498752799391089
+    },
+    "completeness_median_mm": 3.136340234761593,
+    "completeness_frac_within": 0.1991876855865388,
+    "completeness_frac_within_seen": 0.1976464295266114
+   }
+  }
+ },
+ {
+  "view": "grid_y-030_p+00_f050",
+  "kind": "grid",
+  "yaw": -30,
+  "pitch": 0,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 3.436489710400992,
+   "p90_abs": 12.979792106442106,
+   "median_signed": -0.865933276796887,
+   "median_abs_seen": 3.2829725749425496,
+   "median_abs_unseen": 3.6543498600199755,
+   "frac_seen": 0.5841130798327693,
+   "depth_offset_mm": 13.25,
+   "face": {
+    "n_pred_in_mask": 2288,
+    "median_abs": 2.752818481339112,
+    "p90_abs": 11.492989137865385,
+    "median_signed": -0.11587070208558219,
+    "median_abs_seen": 3.0313008378317035,
+    "median_abs_unseen": 1.5583784830274139,
+    "frac_seen": 0.8994755244755245,
+    "regions_median_abs": {
+     "forehead": 2.8132607730707315,
+     "temples": 2.4720375866184106,
+     "periorbital": 2.7658215070806564,
+     "nose": 1.9578634556254788,
+     "cheeks": 1.788886216418581,
+     "lips": 4.633803161262302,
+     "chin": 5.199091144192881
+    },
+    "regions_median_signed": {
+     "forehead": -0.91611267125621,
+     "temples": -2.429733458689114,
+     "periorbital": -0.8135539675814395,
+     "nose": 0.05803899892293009,
+     "cheeks": 1.0428213237464985,
+     "lips": 4.633803161262302,
+     "chin": 5.199091144192881
+    },
+    "completeness_median_mm": 3.365260071404722,
+    "completeness_frac_within": 0.1880610259735827,
+    "completeness_frac_within_seen": 0.18835074390629947
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.282103251637345,
+   "p90_abs": 11.672159381004425,
+   "median_signed": 0.07064331268602946,
+   "median_abs_seen": 2.1273596983154563,
+   "median_abs_unseen": 2.4228643093268163,
+   "frac_seen": 0.5677881743977703,
+   "icp_scale": 1.0523373331701633,
+   "icp_scale_bounded": false,
+   "size_error": -0.04973436893329375,
+   "depth_scale": 0.9909063792295452,
+   "face": {
+    "n_pred_in_mask": 2126,
+    "median_abs": 1.956370556187308,
+    "p90_abs": 11.925411190990882,
+    "median_signed": 0.23081811546314057,
+    "median_abs_seen": 2.070736785465134,
+    "median_abs_unseen": 1.3145025776942265,
+    "frac_seen": 0.8598306679209784,
+    "regions_median_abs": {
+     "forehead": 3.820692725310028,
+     "temples": 2.4164056566601317,
+     "periorbital": 1.812027673751507,
+     "nose": 1.1973159574869179,
+     "cheeks": 1.1980526573612986,
+     "lips": 2.042346113887449,
+     "chin": 2.7481619022299464
+    },
+    "regions_median_signed": {
+     "forehead": -0.27168876322913715,
+     "temples": -1.486139253921023,
+     "periorbital": 0.10620012432448422,
+     "nose": 0.7157164898918358,
+     "cheeks": -0.44468734090318646,
+     "lips": 1.830238845080527,
+     "chin": -1.2842642615828792
+    },
+    "completeness_median_mm": 3.0426526414708124,
+    "completeness_frac_within": 0.21434178640909246,
+    "completeness_frac_within_seen": 0.2170216614661059
+   }
+  }
+ },
+ {
+  "view": "grid_y+000_p+00_f050",
+  "kind": "grid",
+  "yaw": 0,
+  "pitch": 0,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 2.8336408429148814,
+   "p90_abs": 13.003229516340538,
+   "median_signed": -0.9941117048139341,
+   "median_abs_seen": 2.3007313002623953,
+   "median_abs_unseen": 3.973070479113204,
+   "frac_seen": 0.5737607007764284,
+   "depth_offset_mm": 11.75,
+   "face": {
+    "n_pred_in_mask": 2262,
+    "median_abs": 2.221665056161107,
+    "p90_abs": 11.650137580524971,
+    "median_signed": -0.22083215391108724,
+    "median_abs_seen": 2.3007575917075918,
+    "median_abs_unseen": 1.3342259003100372,
+    "frac_seen": 0.9279398762157383,
+    "regions_median_abs": {
+     "forehead": 3.5708790960354744,
+     "temples": 2.922909901169371,
+     "periorbital": 1.964845292803615,
+     "nose": 1.1718070932664928,
+     "cheeks": 1.717649137297885,
+     "lips": 2.7217275595473263,
+     "chin": 3.049871872995411
+    },
+    "regions_median_signed": {
+     "forehead": -1.7363331155176445,
+     "temples": -2.268814017817858,
+     "periorbital": -0.4895558324111363,
+     "nose": 0.09425915817149015,
+     "cheeks": 0.21391157362435415,
+     "lips": 2.2110793285056536,
+     "chin": 3.049871872995411
+    },
+    "completeness_median_mm": 3.2420987830609764,
+    "completeness_frac_within": 0.19191781289463805,
+    "completeness_frac_within_seen": 0.18522553933318806
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.2454850851668495,
+   "p90_abs": 11.381388360463301,
+   "median_signed": 0.14968836444386657,
+   "median_abs_seen": 1.946369026256024,
+   "median_abs_unseen": 2.642653379918743,
+   "frac_seen": 0.5779414692414891,
+   "icp_scale": 1.041791478007325,
+   "icp_scale_bounded": false,
+   "size_error": -0.04011501235089876,
+   "depth_scale": 0.9871787131229784,
+   "face": {
+    "n_pred_in_mask": 2152,
+    "median_abs": 1.9268887422696184,
+    "p90_abs": 11.490336395222922,
+    "median_signed": 0.473779258434327,
+    "median_abs_seen": 2.013329103671641,
+    "median_abs_unseen": 1.3546893801195052,
+    "frac_seen": 0.9200743494423792,
+    "regions_median_abs": {
+     "forehead": 3.901296642815609,
+     "temples": 2.7276551576413848,
+     "periorbital": 1.7534027276344684,
+     "nose": 1.5170986788116805,
+     "cheeks": 1.0629302432696441,
+     "lips": 1.3778627019980205,
+     "chin": 2.7694014611070306
+    },
+    "regions_median_signed": {
+     "forehead": -1.3138456009921669,
+     "temples": -0.8456249938129411,
+     "periorbital": 0.3591497072707216,
+     "nose": 1.1810414396886642,
+     "cheeks": 0.3711986431362925,
+     "lips": 0.827776086519484,
+     "chin": 1.4262811397391486
+    },
+    "completeness_median_mm": 3.1178292293772616,
+    "completeness_frac_within": 0.1976859278473668,
+    "completeness_frac_within_seen": 0.19085494297958888
+   }
+  }
+ },
+ {
+  "view": "grid_y+030_p+00_f050",
+  "kind": "grid",
+  "yaw": 30,
+  "pitch": 0,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 2.8605777619757524,
+   "p90_abs": 12.858406026049291,
+   "median_signed": -1.976139518688656,
+   "median_abs_seen": 2.189167208598592,
+   "median_abs_unseen": 4.040643062172638,
+   "frac_seen": 0.555644037427832,
+   "depth_offset_mm": 20.5,
+   "face": {
+    "n_pred_in_mask": 2173,
+    "median_abs": 2.247553452391335,
+    "p90_abs": 14.958606981854023,
+    "median_signed": -1.8903354929161191,
+    "median_abs_seen": 2.0882844550858985,
+    "median_abs_unseen": 2.820851999216741,
+    "frac_seen": 0.810860561435803,
+    "regions_median_abs": {
+     "forehead": 2.6625685132476025,
+     "temples": 9.146304897676808,
+     "periorbital": 2.183661184885255,
+     "nose": 1.7113257284400625,
+     "cheeks": 1.8320192084929978,
+     "lips": 1.7126412184141597,
+     "chin": 1.3901786819232753
+    },
+    "regions_median_signed": {
+     "forehead": -2.4819037860162805,
+     "temples": -9.146304897676808,
+     "periorbital": -1.8604444081072598,
+     "nose": -1.2031670010740216,
+     "cheeks": -0.06339391014900009,
+     "lips": -1.1654497520073124,
+     "chin": -1.0298260212476973
+    },
+    "completeness_median_mm": 3.0761033990379816,
+    "completeness_frac_within": 0.18932386770879553,
+    "completeness_frac_within_seen": 0.21493599519386294
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.2842712786734447,
+   "p90_abs": 11.205539709085178,
+   "median_signed": 0.21392835776195052,
+   "median_abs_seen": 2.182665764918495,
+   "median_abs_unseen": 2.4652801299454215,
+   "frac_seen": 0.5608202269560024,
+   "icp_scale": 1.029569970774282,
+   "icp_scale_bounded": false,
+   "size_error": -0.02872070049988351,
+   "depth_scale": 0.9987088459960011,
+   "face": {
+    "n_pred_in_mask": 2122,
+    "median_abs": 2.000787311888873,
+    "p90_abs": 12.043390911131105,
+    "median_signed": 0.489016467226693,
+    "median_abs_seen": 2.0343739383651642,
+    "median_abs_unseen": 1.8479192399889235,
+    "frac_seen": 0.8242224316682375,
+    "regions_median_abs": {
+     "forehead": 2.9859442791115383,
+     "temples": 3.9347342693679286,
+     "periorbital": 1.826791489446135,
+     "nose": 0.9554775658451823,
+     "cheeks": 2.3759691583353146,
+     "lips": 1.9274915348634263,
+     "chin": 2.559435324802174
+    },
+    "regions_median_signed": {
+     "forehead": -0.7382585916691173,
+     "temples": -3.9347342693679286,
+     "periorbital": 0.4107822779453748,
+     "nose": 0.7587093233211841,
+     "cheeks": 2.3622626432635183,
+     "lips": 1.32140692869411,
+     "chin": 2.110804623686109
+    },
+    "completeness_median_mm": 3.1398180918728924,
+    "completeness_frac_within": 0.1927710843373494,
+    "completeness_frac_within_seen": 0.1965432783400342
+   }
+  }
+ },
+ {
+  "view": "grid_y-030_p+15_f050",
+  "kind": "grid",
+  "yaw": -30,
+  "pitch": 15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 5.543638890460774,
+   "p90_abs": 15.498404189528676,
+   "median_signed": -0.44787280417677433,
+   "median_abs_seen": 5.53275916467288,
+   "median_abs_unseen": 5.547852904773476,
+   "frac_seen": 0.5805295640055743,
+   "depth_offset_mm": 4.0,
+   "face": {
+    "n_pred_in_mask": 2562,
+    "median_abs": 5.050219782389984,
+    "p90_abs": 14.079348618831052,
+    "median_signed": 0.638018568856649,
+    "median_abs_seen": 5.43709999977465,
+    "median_abs_unseen": 3.047626067724579,
+    "frac_seen": 0.8992974238875878,
+    "regions_median_abs": {
+     "forehead": 3.6665886534056087,
+     "temples": 3.759144240907287,
+     "periorbital": 4.6280064746630725,
+     "nose": 3.388381524292992,
+     "cheeks": 6.598933771721387,
+     "lips": 10.22211463613706,
+     "chin": 8.386303708440767
+    },
+    "regions_median_signed": {
+     "forehead": -1.5937817485409478,
+     "temples": -3.281568906434872,
+     "periorbital": -1.1557191926385897,
+     "nose": 1.2683939236050348,
+     "cheeks": 6.598933771721387,
+     "lips": 10.22211463613706,
+     "chin": 8.386303708440767
+    },
+    "completeness_median_mm": 4.408046312523681,
+    "completeness_frac_within": 0.1311307553158811,
+    "completeness_frac_within_seen": 0.14029591787556026
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.397653397333652,
+   "p90_abs": 11.580828328281234,
+   "median_signed": 0.06079911265669673,
+   "median_abs_seen": 2.332084437344485,
+   "median_abs_unseen": 2.476714176932336,
+   "frac_seen": 0.5172207843917977,
+   "icp_scale": 1.0602260809011859,
+   "icp_scale_bounded": false,
+   "size_error": -0.056804941876164805,
+   "depth_scale": 0.9887043901619752,
+   "face": {
+    "n_pred_in_mask": 2115,
+    "median_abs": 2.048095337699631,
+    "p90_abs": 12.448616139467672,
+    "median_signed": 0.2550094491195694,
+    "median_abs_seen": 2.2355237581522696,
+    "median_abs_unseen": 1.731665375376172,
+    "frac_seen": 0.7957446808510639,
+    "regions_median_abs": {
+     "forehead": 4.506828946199816,
+     "temples": 4.406619947317254,
+     "periorbital": 1.684831863923433,
+     "nose": 1.6230478443573835,
+     "cheeks": 1.345621048889665,
+     "lips": 2.102625571607118,
+     "chin": 1.5982553422768557
+    },
+    "regions_median_signed": {
+     "forehead": -0.8975820647326331,
+     "temples": -4.406619947317254,
+     "periorbital": -0.18082422865351547,
+     "nose": 1.1494314760015663,
+     "cheeks": 0.40225473497317177,
+     "lips": 1.7488723432279913,
+     "chin": -0.3280629998428012
+    },
+    "completeness_median_mm": 3.1489633931506655,
+    "completeness_frac_within": 0.19666200211611318,
+    "completeness_frac_within_seen": 0.1990939322376982
+   }
+  }
+ },
+ {
+  "view": "grid_y+000_p+15_f050",
+  "kind": "grid",
+  "yaw": 0,
+  "pitch": 15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 3.373516231127695,
+   "p90_abs": 14.187236443500609,
+   "median_signed": -0.910751205229374,
+   "median_abs_seen": 3.1173237386262254,
+   "median_abs_unseen": 3.6796737016494907,
+   "frac_seen": 0.5659964164841728,
+   "depth_offset_mm": 4.5,
+   "face": {
+    "n_pred_in_mask": 2580,
+    "median_abs": 2.85890916278335,
+    "p90_abs": 11.98800669654987,
+    "median_signed": -0.27244023679860363,
+    "median_abs_seen": 2.895276378916295,
+    "median_abs_unseen": 2.708864069725676,
+    "frac_seen": 0.9383720930232559,
+    "regions_median_abs": {
+     "forehead": 2.5618996168530774,
+     "temples": 2.4482569431154584,
+     "periorbital": 2.173318360756019,
+     "nose": 2.7844655436667782,
+     "cheeks": 3.9320470332726423,
+     "lips": 5.938044263635124,
+     "chin": 6.652369750934408
+    },
+    "regions_median_signed": {
+     "forehead": -1.6465832029135394,
+     "temples": -1.8716378615223577,
+     "periorbital": -0.9384686302970335,
+     "nose": 0.2723400735178083,
+     "cheeks": 3.9320470332726423,
+     "lips": 5.938044263635124,
+     "chin": 6.652369750934408
+    },
+    "completeness_median_mm": 3.7314701511463704,
+    "completeness_frac_within": 0.17150755998498243,
+    "completeness_frac_within_seen": 0.17389809792987548
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.340122913372966,
+   "p90_abs": 11.539779865601421,
+   "median_signed": 0.10490369292497762,
+   "median_abs_seen": 2.0841370026964414,
+   "median_abs_unseen": 2.6633006308893896,
+   "frac_seen": 0.5403145530559427,
+   "icp_scale": 1.0535129089948205,
+   "icp_scale_bounded": false,
+   "size_error": -0.05079473496521114,
+   "depth_scale": 0.9866723165116066,
+   "face": {
+    "n_pred_in_mask": 2179,
+    "median_abs": 2.1291312467442247,
+    "p90_abs": 12.19024717927057,
+    "median_signed": 0.3724238694860529,
+    "median_abs_seen": 2.1714708791615354,
+    "median_abs_unseen": 1.895102904486948,
+    "frac_seen": 0.8655346489215237,
+    "regions_median_abs": {
+     "forehead": 3.912819354529753,
+     "temples": 3.7241417066013582,
+     "periorbital": 1.6518280039406843,
+     "nose": 1.7371464756171389,
+     "cheeks": 1.2965064097232162,
+     "lips": 1.621143798983381,
+     "chin": 1.88385781440563
+    },
+    "regions_median_signed": {
+     "forehead": -0.6825796684195198,
+     "temples": -3.1695729029757866,
+     "periorbital": 0.09525960141851152,
+     "nose": 1.2626047436169585,
+     "cheeks": 1.172350376174582,
+     "lips": 1.2905099755230567,
+     "chin": 0.35806382396613096
+    },
+    "completeness_median_mm": 3.1812447182124552,
+    "completeness_frac_within": 0.18116659271647498,
+    "completeness_frac_within_seen": 0.17447101061798181
+   }
+  }
+ },
+ {
+  "view": "grid_y+030_p+15_f050",
+  "kind": "grid",
+  "yaw": 30,
+  "pitch": 15,
+  "f_equiv_mm": 50.0,
+  "status": "ok",
+  "smirk_B": {
+   "median_abs": 3.221740258575248,
+   "p90_abs": 12.851924451691106,
+   "median_signed": -1.5040730278306773,
+   "median_abs_seen": 3.034775872904328,
+   "median_abs_unseen": 3.4485781877042205,
+   "frac_seen": 0.5415090583316743,
+   "depth_offset_mm": 12.5,
+   "face": {
+    "n_pred_in_mask": 2344,
+    "median_abs": 2.757614120365533,
+    "p90_abs": 14.57056755743412,
+    "median_signed": -1.5793473025002984,
+    "median_abs_seen": 2.7590663385457175,
+    "median_abs_unseen": 2.753418496017229,
+    "frac_seen": 0.8080204778156996,
+    "regions_median_abs": {
+     "forehead": 2.855412652755838,
+     "temples": 9.574337976167937,
+     "periorbital": 2.202422674823111,
+     "nose": 2.6669331641215686,
+     "cheeks": 3.622626660852563,
+     "lips": 3.535604976909785,
+     "chin": 5.381966570828301
+    },
+    "regions_median_signed": {
+     "forehead": -2.7878130714328164,
+     "temples": -9.574337976167937,
+     "periorbital": -1.9484358173806213,
+     "nose": -1.1581353637498024,
+     "cheeks": 3.365042866412991,
+     "lips": 2.0567330801374952,
+     "chin": 3.4811483763429036
+    },
+    "completeness_median_mm": 3.7464934541328754,
+    "completeness_frac_within": 0.1733164954435305,
+    "completeness_frac_within_seen": 0.188843782889791
+   }
+  },
+  "smirk_C": {
+   "median_abs": 2.3519765529489325,
+   "p90_abs": 11.139370640886067,
+   "median_signed": 0.17525832079695652,
+   "median_abs_seen": 2.2155422287853304,
+   "median_abs_unseen": 2.4818502044768236,
+   "frac_seen": 0.5180171212422855,
+   "icp_scale": 1.0330194069805025,
+   "icp_scale_bounded": false,
+   "size_error": -0.03196397546587981,
+   "depth_scale": 1.0046286502913504,
+   "face": {
+    "n_pred_in_mask": 2114,
+    "median_abs": 2.0662029170209424,
+    "p90_abs": 11.985942124237376,
+    "median_signed": 0.44657472508449236,
+    "median_abs_seen": 2.0975435714569626,
+    "median_abs_unseen": 1.964275623744554,
+    "frac_seen": 0.772469252601703,
+    "regions_median_abs": {
+     "forehead": 3.7813636166854243,
+     "temples": 5.439279420539183,
+     "periorbital": 1.688143647026577,
+     "nose": 1.1490812620829682,
+     "cheeks": 2.00221190335622,
+     "lips": 2.0008182888544535,
+     "chin": 1.8231672494816287
+    },
+    "regions_median_signed": {
+     "forehead": -1.0956364615938952,
+     "temples": -5.439279420539183,
+     "periorbital": 0.24800421589251925,
+     "nose": 1.1074192409122823,
+     "cheeks": 2.00221190335622,
+     "lips": 1.5844997564444503,
+     "chin": 1.3360717875314092
+    },
+    "completeness_median_mm": 3.1158334223404127,
+    "completeness_frac_within": 0.18860711969691799,
+    "completeness_frac_within_seen": 0.19460732721896457
+   }
+  }
+ }
+]
